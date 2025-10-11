@@ -2,7 +2,8 @@
 
 <div alig<div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=krobo002&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div><"center">
+</div>
+<div alig<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=2E96F7&center=true&vCenter=true&width=500&lines=Software+Developer;Problem+Solver;Technology+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
 </div>
 
