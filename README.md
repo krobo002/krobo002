@@ -11,7 +11,6 @@
 
 I'm a passionate software developer who loves building innovative solutions and solving complex problems. I enjoy working with various technologies and am always excited to learn something new!
 
-- 🔭 I'm currently working on **SQL-Of-Thought** and **Spaced Repetition Learning Systems**
 - 🌱 I'm constantly learning and exploring new technologies
 - 💡 I love building tools that help people learn and grow
 - 🎯 Focus areas: **Full-Stack Development**, **Machine Learning**, **Algorithm Design**
